@@ -30,7 +30,7 @@ nav a.l.now{color:var(--main);font-weight:700;border-color:var(--main)}
 /* hero */
 .hero{background:linear-gradient(135deg,#eaf4ee 0%,#f7f8f6 55%,#fbecef 100%);border-bottom:1px solid var(--line)}
 .hero .wrap{display:grid;grid-template-columns:220px 1fr;gap:52px;align-items:center;padding-top:72px;padding-bottom:64px}
-.hero img{width:220px;height:220px;border-radius:50%;object-fit:cover;object-position:50% 28%;border:6px solid #fff;box-shadow:var(--shadow)}
+.hero img{width:220px;height:220px;border-radius:50%;object-fit:cover;border:6px solid #fff;box-shadow:var(--shadow)}
 .eyebrow{font-size:15px;font-weight:700;letter-spacing:.12em;color:var(--accent);margin:0 0 6px}
 h1{font-size:60px;line-height:1.12;margin:0 0 10px;letter-spacing:.02em}
 .role{font-size:22px;color:var(--main);font-weight:700;margin:0 0 14px}
@@ -61,6 +61,30 @@ h3.group::after{content:"";flex:1;height:1px;background:var(--line)}
 .exp{margin-top:22px;display:grid;grid-template-columns:1fr 1.6fr;gap:22px}
 .exp .box{border-top:0;border-left:4px solid var(--faint)}
 .exp .box:last-child{border-left-color:var(--accent)}
+
+/* resume */
+.cv{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.9fr);gap:22px;align-items:start}
+.cv aside,.cv .main{display:grid;gap:22px}
+.cv .box,.bio{border-top-color:var(--main)}
+.cv aside .box:nth-child(2){border-top-color:#3a6ea5}
+.cv .main .box:nth-child(2){border-top-color:#e0a030}
+.cv .main .box:nth-child(3){border-top-color:var(--accent)}
+.kv{display:grid;grid-template-columns:auto 1fr;gap:6px 16px;margin:0;font-size:17px}
+.kv dt{color:var(--faint)}
+.kv dd{margin:0}
+.skl{font-size:14px;color:var(--faint);margin:12px 0 6px!important}
+.skl:first-of-type{margin-top:0!important}
+.pills{display:flex;flex-wrap:wrap;gap:6px;margin:0;padding:0;list-style:none}
+.pills li{background:var(--main-soft);color:var(--main);border-radius:6px;padding:1px 10px;font-size:15px}
+.tl{list-style:none;margin:0;padding:0}
+.tl li{position:relative;padding:0 0 16px 22px;border-left:2px solid var(--line);margin-left:6px}
+.tl li:last-child{padding-bottom:0}
+.tl li::before{content:"";position:absolute;left:-7px;top:8px;width:12px;height:12px;border-radius:50%;background:#fff;border:3px solid var(--main)}
+.tl b{font-size:19px;display:block}
+.tl span{font-size:15px;color:var(--sub);display:block}
+.tl p{margin:6px 0 0;color:#2c3743}
+.bio{margin-top:22px;border-top:4px solid var(--main)}
+.bio p{margin:0 0 10px}
 
 /* cards */
 .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
@@ -112,7 +136,7 @@ footer{padding:28px 0 60px;color:var(--sub);border-top:1px solid var(--line);fon
   .hero .wrap{grid-template-columns:1fr;gap:22px;padding-top:40px;padding-bottom:40px}
   .hero img{width:150px;height:150px}
   h1{font-size:42px}h2{font-size:28px}.role{font-size:19px}.intro{font-size:18px}
-  .cols,.grid,.exp,.two,.learn{grid-template-columns:minmax(0,1fr)}
+  .cols,.grid,.exp,.two,.learn,.cv{grid-template-columns:minmax(0,1fr)}
   .kpis{grid-template-columns:repeat(2,minmax(0,1fr))}
   .git{flex-direction:column;align-items:flex-start}
   nav .brand{display:none}nav .wrap{gap:14px;justify-content:space-between}nav a.l{font-size:15px}
@@ -120,20 +144,20 @@ footer{padding:28px 0 60px;color:var(--sub);border-top:1px solid var(--line);fon
 </style>
 </head>
 <body>
-<nav><div class="wrap"><a class="brand" href="#top">施冠宏<span>.</span></a><a class="l" href="#about">關於我</a><a class="l" href="#works">課程作業</a><a class="l" href="#project">自主分析</a><a class="l" href="#learn">心得</a></div></nav>
+<nav><div class="wrap"><a class="brand" href="#top">施冠宏<span>.</span></a><a class="l" href="#about">簡歷</a><a class="l" href="#works">課程作業</a><a class="l" href="#project">自主分析</a><a class="l" href="#learn">心得</a></div></nav>
 
 <header class="hero" id="top"><div class="wrap">
-  <img src="assets/photo.jpg" alt="施冠宏的大頭照">
+  <img src="assets/avatar.jpg" alt="施冠宏的 GitHub 頭像">
   <div>
-    <p class="eyebrow">DATA ANALYSIS PORTFOLIO</p>
+    <p class="eyebrow">RESUME · DATA ANALYSIS</p>
     <h1>施冠宏</h1>
-    <p class="role">輔仁大學 統計資訊學系｜412421331</p>
-    <p class="intro">我用 R 和 Python 做資料分析，從整理資料、建立模型到說明結果。這裡是我的數位簡歷，以及這學期機器學習課程的作品。</p>
-    <ul class="chips"><li>R</li><li>Python</li><li>機器學習</li><li>時間序列</li><li>深度學習</li><li>Git／GitHub</li></ul>
+    <p class="role">輔仁大學 統計資訊學系 四年級｜輔修 教育大數據微學程</p>
+    <p class="intro">我用 R 和 Python 做資料分析，從資料清理、特徵設計到模型評估，最在意的是「分析結果能不能幫人做決定」。</p>
+    <ul class="chips"><li>R</li><li>Python</li><li>機器學習</li><li>時間序列</li><li>教育大數據</li><li>Git／GitHub</li></ul>
     <div class="stats">
+      <div><b>2</b><span>個專題</span></div>
       <div><b>6</b><span>份課程作業</span></div>
       <div><b>1</b><span>份自主分析</span></div>
-      <div><b>2</b><span>種程式語言（R、Python）</span></div>
     </div>
   </div>
 </div></header>
@@ -141,15 +165,57 @@ footer{padding:28px 0 60px;color:var(--sub);border-top:1px solid var(--line);fon
 <div class="wrap">
 
 <section id="about">
-  <div class="sec-head"><p class="eyebrow">01 · ABOUT</p><h2>關於我</h2><p class="lead">下面每一項技能，在「課程作業」都有對應的作品。</p></div>
-  <div class="cols">
-    <div class="box"><h3>程式與工具</h3><p>R、Python、SPSS、Excel<br>Git 與 GitHub、Google Colab</p></div>
-    <div class="box"><h3>統計與機器學習</h3><p>LDA、QDA、SVM<br>決策樹、隨機森林、XGBoost<br>PCA、t-SNE、K-means</p></div>
-    <div class="box"><h3>時間序列與深度學習</h3><p>SARIMA<br>RNN、LSTM、GRU<br>CNN 影像辨識</p></div>
+  <div class="sec-head"><p class="eyebrow">01 · RESUME</p><h2>簡歷</h2></div>
+  <div class="cv">
+    <aside>
+      <div class="box">
+        <h3>基本資料</h3>
+        <dl class="kv">
+          <dt>姓名</dt><dd>施冠宏</dd>
+          <dt>學校</dt><dd>輔仁大學 統計資訊學系</dd>
+          <dt>學號</dt><dd>412421331</dd>
+          <dt>輔修</dt><dd>教育大數據微學程</dd>
+          <dt>興趣</dt><dd>聽音樂、看小說</dd>
+          <dt>GitHub</dt><dd><a href="https://github.com/BGwatermelon" target="_blank" rel="noopener">BGwatermelon</a></dd>
+        </dl>
+      </div>
+      <div class="box">
+        <h3>技能</h3>
+        <p class="skl">程式與工具</p>
+        <ul class="pills"><li>R</li><li>Python</li><li>SPSS</li><li>Excel</li><li>Git／GitHub</li><li>Colab</li></ul>
+        <p class="skl">統計與機器學習</p>
+        <ul class="pills"><li>迴歸</li><li>LDA／QDA</li><li>SVM</li><li>決策樹</li><li>隨機森林</li><li>XGBoost</li><li>K-means</li><li>PCA</li><li>SMOTE</li></ul>
+        <p class="skl">時間序列與深度學習</p>
+        <ul class="pills"><li>SARIMA</li><li>RNN／LSTM／GRU</li><li>CNN</li></ul>
+      </div>
+    </aside>
+    <div class="main">
+      <div class="box">
+        <h3>學歷</h3>
+        <ul class="tl">
+          <li><b>輔仁大學 統計資訊學系</b><span>在學・四年級</span><p>大二起修讀教育大數據微學程。</p></li>
+          <li><b>新北市立新北高級中學</b><span>畢業</span></li>
+        </ul>
+      </div>
+      <div class="box">
+        <h3>經歷</h3>
+        <ul class="tl">
+          <li><b>校務資料分析 臨時助理</b><span>輔仁大學・盧宏益老師</span><p>負責校務資料的蒐集與處理，完整走過資料清理、特徵設計到模型評估的分析流程。</p></li>
+        </ul>
+      </div>
+      <div class="box">
+        <h3>專題</h3>
+        <ul class="tl">
+          <li><b>畢業專題：全民數據科學實驗室</b><span>七人小組・負責迴歸分析模組</span><p>建置統計學習平台，設計「反直覺按鈕」，讓學習者親手看見離群值與樣本結構如何改變迴歸結論。<a target="_blank" rel="noopener" href="https://statlulume-is-me.github.io/stat_1111/">開啟網站 →</a></p></li>
+          <li><b>教育大數據專題：從軌跡到預警</b><span>大學生學業危機的早期辨識與精準介入・指導：盧宏益老師</span><p>用 K-means 依 GPA 起伏的形狀分群，再只用大一資料建模以避免資料洩漏；結合 SMOTE 與代價敏感學習，隨機森林召回率達 73.33%，並把預測結果轉成四級介入方案。</p></li>
+        </ul>
+      </div>
+    </div>
   </div>
-  <div class="exp">
-    <div class="box"><h3>學歷</h3><p>輔仁大學 統計資訊學系<br>新北市立新北高級中學</p></div>
-    <div class="box"><h3>專題：全民數據科學實驗室</h3><p>和組員做一個數據科學科普網站，用互動的方式介紹統計與資料分析的觀念，讓沒有統計背景的人也看得懂。<a target="_blank" rel="noopener" href="https://statlulume-is-me.github.io/stat_1111/">開啟網站 →</a></p></div>
+  <div class="box bio">
+    <h3>自傳</h3>
+    <p>我就讀輔仁大學統計資訊學系，課程中學了 R、Python、SPSS 等統計軟體，也自己選修 Excel 相關課程。大二起修讀教育大數據微學程，並擔任校務資料分析的臨時助理，實際處理過真實的校務資料。</p>
+    <p>兩個專題讓我發現，最難的往往不是建模，而是決策：資源有限時該先幫誰、閾值要怎麼依誤判的代價來設定。我希望未來投入資料驅動的決策支援工作，讓統計分析真正派上用場。</p>
   </div>
 </section>
 
