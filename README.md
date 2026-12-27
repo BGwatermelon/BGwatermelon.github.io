@@ -6,6 +6,7 @@
 
 | 資料夾 | 內容 | 工具 |
 |---|---|---|
+| [07-self-analysis-enrollment](works/07-self-analysis-enrollment) | **自主分析**：少子化下，哪些大學的新生已經比畢業班少？（PCA、K-means、決策樹、隨機森林） | Python |
 | [01-week2-eda-pca-tsne](works/01-week2-eda-pca-tsne) | 第二週：資料視覺化、探索分析、PCA、t-SNE | Python |
 | [02-lda-svm-breast-cancer](works/02-lda-svm-breast-cancer) | 期中作業：乳癌分類（LDA、QDA、SVM） | R |
 | [03-ensemble-baseball](works/03-ensemble-baseball) | 集成學習：預測球員薪資（迴歸樹、隨機森林、XGBoost） | R |

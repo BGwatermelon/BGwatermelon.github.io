@@ -48,11 +48,18 @@ h4 i{font-style:normal;color:var(--accent);margin-right:10px}
 .card p{margin:0 0 8px}
 .card strong{color:var(--accent);font-size:19px}
 .git{margin:26px 0 0;background:var(--soft);border-radius:10px;padding:16px 22px}
-.todo{background:#fff6e5;border:2px dashed #e0a030;border-radius:10px;padding:24px 28px}
+.two{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:32px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:10px;padding:22px 26px;margin-bottom:8px}
+.two img{width:100%;display:block}
+.two p{margin:0 0 12px}
+table{border-collapse:collapse;width:100%;margin:0 0 14px}
+th,td{text-align:left;padding:8px 4px;border-bottom:1px solid var(--line)}
+td:last-child,th:last-child{text-align:right;font-variant-numeric:tabular-nums}
+tr.hot td{font-weight:700;color:var(--accent)}
+.btn{display:inline-block;padding:10px 22px;border-radius:6px;background:var(--main);color:#fff;text-decoration:none;font-weight:700}
 .learn{margin:0;padding:0;list-style:none;font-size:24px}
 .learn li{padding:10px 0}
 footer{padding:24px 0 60px;color:var(--sub);border-top:1px solid var(--line);font-size:17px}
-@media(max-width:820px){body{font-size:17px}.wrap{padding:0 20px}header{grid-template-columns:1fr;gap:20px;padding:40px 0 34px}header img{width:140px;height:140px}.cols,.grid,.exp{grid-template-columns:minmax(0,1fr)}h1{font-size:40px}h2{font-size:28px}.role{font-size:20px}.intro,.lead{font-size:18px}.learn{font-size:19px}.card img{height:auto;max-height:230px}nav b{display:none}nav .wrap{gap:14px;font-size:15px;justify-content:space-between}}
+@media(max-width:820px){body{font-size:17px}.wrap{padding:0 20px}header{grid-template-columns:1fr;gap:20px;padding:40px 0 34px}header img{width:140px;height:140px}.cols,.grid,.exp,.two{grid-template-columns:minmax(0,1fr)}h1{font-size:40px}h2{font-size:28px}.role{font-size:20px}.intro,.lead{font-size:18px}.learn{font-size:19px}.card img{height:auto;max-height:230px}nav b{display:none}nav .wrap{gap:14px;font-size:15px;justify-content:space-between}}
 </style>
 </head>
 <body>
@@ -100,7 +107,7 @@ footer{padding:24px 0 60px;color:var(--sub);border-top:1px solid var(--line);fon
 
   <h3>時間序列</h3>
   <div class="grid">
-    <a class="card" target="_blank" rel="noopener" href="https://github.com/BGwatermelon/BGwatermelon.github.io/tree/main/works/05-rnn-glucose"><img src="works/05-rnn-glucose/images/cgm_data.png" alt="模擬血糖資料"><div><small>Python｜W12</small><h4><i>5</i>RNN：預測 30 分鐘後的血糖</h4><p>SimpleRNN、LSTM、GRU，再加入「一天中的時刻」。</p><strong>【執行後補上最佳 RMSE】</strong></div></a>
+    <a class="card" target="_blank" rel="noopener" href="https://github.com/BGwatermelon/BGwatermelon.github.io/tree/main/works/05-rnn-glucose"><img src="works/05-rnn-glucose/images/forecast.png" alt="30 分鐘後血糖的預測與實際值"><div><small>Python｜W12</small><h4><i>5</i>RNN：預測 30 分鐘後的血糖</h4><p>SimpleRNN、LSTM、GRU，再加入「一天中的時刻」。</p><strong>誤差從 13.98 降到 9.96（少 29%）</strong></div></a>
     <a class="card" target="_blank" rel="noopener" href="https://github.com/BGwatermelon/BGwatermelon.github.io/tree/main/works/06-time-series-co2"><img src="works/06-time-series-co2/images/forecast.png" alt="CO2 預測圖"><div><small>Python｜W15</small><h4><i>6</i>時間序列：SARIMA vs LSTM</h4><p>預測 60 個月的 CO₂ 濃度，傳統模型反而贏。</p><strong>SARIMA 0.945，LSTM 1.731（RMSE）</strong></div></a>
   </div>
 
@@ -108,16 +115,39 @@ footer{padding:24px 0 60px;color:var(--sub);border-top:1px solid var(--line);fon
 </section>
 
 <section id="project">
-  <h2>自主分析</h2>
-  <div class="todo"><b>【自主分析待補】</b>選好題目和資料後，這一段會放：問題、資料來源、方法、結果圖與結論。</div>
+  <h2>自主分析：少子化下，哪些大學的新生已經比畢業班少？</h2>
+  <p class="lead">課程提供的 110 學年各校學生數，日間學士班與四技共 137 所。新生比 = 一年級 ÷ 四年級。</p>
+  <div class="two">
+    <img src="works/07-self-analysis-enrollment/images/box_intake.png" alt="各類學校的新生比分布">
+    <div>
+      <table>
+        <tr><th>學校類型</th><th>新生比 &lt; 0.8</th></tr>
+        <tr><td>公立（44 所）</td><td>0%</td></tr>
+        <tr><td>私立一般（37 所）</td><td>11%</td></tr>
+        <tr class="hot"><td>私立技職（56 所）</td><td>41%</td></tr>
+      </table>
+      <p>27 所萎縮學校<b>全部是私立</b>，有 2 所這一年沒有招到新生。輔仁大學的新生比是 1.06。</p>
+      <a class="btn" target="_blank" rel="noopener" href="https://github.com/BGwatermelon/BGwatermelon.github.io/tree/main/works/07-self-analysis-enrollment">看程式與完整說明</a>
+    </div>
+  </div>
+  <h3>不給標籤，K-means 自己找出 22 所「小而萎縮」的學校</h3>
+  <div class="two">
+    <img src="works/07-self-analysis-enrollment/images/pca_kmeans.png" alt="PCA 平面上的 K-means 分群">
+    <div>
+      <p>規模、新生比、女生比例、延修比例四個特徵標準化後，輪廓係數支持分成兩群。</p>
+      <p>再用決策樹預測哪些學校萎縮，第一刀是<b>規模約 3,000 人</b>，第二刀是<b>公私立</b>：27 所萎縮學校中，有 22 所是「私立、不到 3,000 人」。</p>
+      <p>全猜「不萎縮」正確率就有 80%，所以改看平衡正確率：邏輯斯迴歸 81.5% 最好。</p>
+    </div>
+  </div>
 </section>
 
 <section id="learn">
-  <h2>我學到的三件事</h2>
+  <h2>我學到的四件事</h2>
   <ul class="learn">
     <li><b>正確率一樣，不代表模型一樣好。</b>乳癌分類時，漏判一個病人的代價比誤報大很多。</li>
     <li><b>模型不是越複雜越好。</b>CO₂ 資料上 SARIMA 贏過 LSTM，要看資料的型態和數量。</li>
     <li><b>模型只在「跟訓練資料長得像」的地方可靠。</b>我的鞋子照片讓 CNN 很有自信地答錯。</li>
+    <li><b>指標要配合目的。</b>找招生萎縮的學校時，全猜「沒問題」也有 80% 正確率，但一所都抓不到。</li>
   </ul>
 </section>
 
