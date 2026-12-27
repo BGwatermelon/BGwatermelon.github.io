@@ -1,0 +1,5 @@
+"Model","MSE","RMSE"
+"Linear regression",0.31,0.557
+"Regression tree",0.211,0.46
+"Random forest",0.128,0.357
+"XGBoost",0.149,0.386

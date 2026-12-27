@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>施冠宏｜資料分析作品集</title>
+<meta name="description" content="輔仁大學統計資訊學系施冠宏的數位簡歷與機器學習作品集">
+<style>
+:root{--ink:#1c2430;--sub:#5a6472;--line:#dde3ea;--bg:#fbfaf8;--main:#2e7d4f;--accent:#d6455d;--soft:#f1f6f2}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:60px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:19px/1.7 "Noto Sans TC","Microsoft JhengHei","PingFang TC",sans-serif}
+a{color:var(--main)}
+.wrap{max-width:1160px;margin:0 auto;padding:0 28px}
+nav{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:26px;align-items:center;height:60px}
+nav b{margin-right:auto;color:var(--accent)}
+nav a{color:var(--sub);text-decoration:none;padding:4px 0;border-bottom:3px solid transparent}
+nav a:hover{color:var(--main)}
+nav a.now{color:var(--main);font-weight:700;border-color:var(--main)}
+header{padding:64px 0 50px;display:grid;grid-template-columns:200px 1fr;gap:44px;align-items:center}
+header img{width:200px;height:200px;border-radius:50%;object-fit:cover;object-position:50% 28%;border:5px solid #fff;box-shadow:0 0 0 2px var(--line)}
+h1{font-size:58px;line-height:1.15;margin:0 0 8px}
+.role{font-size:24px;color:var(--main);font-weight:700;margin:0 0 14px}
+.intro{font-size:21px;max-width:720px;margin:0}
+section{padding:46px 0 54px;border-top:1px solid var(--line)}
+h2{font-size:35px;line-height:1.35;margin:0 0 6px}
+.lead{color:var(--sub);margin:0 0 28px;font-size:20px}
+h3{font-size:24px;margin:42px 0 16px}
+.lead+h3{margin-top:0}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.cols div{background:#fff;border:1px solid var(--line);border-radius:10px;padding:18px 22px}
+.cols h3{font-size:21px;margin:0 0 6px;color:var(--main)}
+.cols p{margin:0}
+.exp{margin:28px 0 0;display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.exp div{padding:4px 0 0 18px;border-left:4px solid var(--accent)}
+.exp h3{font-size:21px;margin:0 0 4px}
+.exp p{margin:0}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.card{background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden;display:flex;flex-direction:column;text-decoration:none;color:inherit}
+.card:hover{border-color:var(--main);box-shadow:0 0 0 2px var(--main)}
+.card img{width:100%;height:250px;object-fit:contain;padding:12px;border-bottom:1px solid var(--line);background:#fff}
+.card div{padding:16px 22px 20px}
+.card small{color:var(--sub);font-size:16px}
+h4{font-size:22px;line-height:1.4;margin:0 0 4px}
+h4 i{font-style:normal;color:var(--accent);margin-right:10px}
+.card p{margin:0 0 8px}
+.card strong{color:var(--accent);font-size:19px}
+.git{margin:26px 0 0;background:var(--soft);border-radius:10px;padding:16px 22px}
+.todo{background:#fff6e5;border:2px dashed #e0a030;border-radius:10px;padding:24px 28px}
+.learn{margin:0;padding:0;list-style:none;font-size:24px}
+.learn li{padding:10px 0}
+footer{padding:24px 0 60px;color:var(--sub);border-top:1px solid var(--line);font-size:17px}
+@media(max-width:820px){body{font-size:17px}.wrap{padding:0 20px}header{grid-template-columns:1fr;gap:20px;padding:40px 0 34px}header img{width:140px;height:140px}.cols,.grid,.exp{grid-template-columns:minmax(0,1fr)}h1{font-size:40px}h2{font-size:28px}.role{font-size:20px}.intro,.lead{font-size:18px}.learn{font-size:19px}.card img{height:auto;max-height:230px}nav b{display:none}nav .wrap{gap:14px;font-size:15px;justify-content:space-between}}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><b>施冠宏</b><a href="#about">關於我</a><a href="#works">課程作業</a><a href="#project">自主分析</a><a href="#learn">心得</a></div></nav>
+<div class="wrap">
+
+<header>
+  <img src="assets/photo.jpg" alt="施冠宏的大頭照">
+  <div>
+    <h1>施冠宏</h1>
+    <p class="role">輔仁大學 統計資訊學系｜412421331</p>
+    <p class="intro">我用 R 和 Python 做資料分析，從整理資料、建立模型到說明結果。這裡是我的數位簡歷，以及這學期機器學習課程的作品。</p>
+  </div>
+</header>
+
+<section id="about">
+  <h2>關於我</h2>
+  <p class="lead">下面每一項技能，在「課程作業」都有對應的作品。</p>
+  <div class="cols">
+    <div><h3>程式與工具</h3><p>R、Python、SPSS、Excel<br>Git 與 GitHub、Google Colab</p></div>
+    <div><h3>統計與機器學習</h3><p>LDA、QDA、SVM<br>決策樹、隨機森林、XGBoost<br>PCA、t-SNE</p></div>
+    <div><h3>時間序列與深度學習</h3><p>SARIMA<br>RNN、LSTM、GRU<br>CNN 影像辨識</p></div>
+  </div>
+  <div class="exp">
+    <div><h3>學歷</h3><p>輔仁大學 統計資訊學系<br>新北市立新北高級中學</p></div>
+    <div><h3>專題：全民數據科學實驗室</h3><p>和組員做一個數據科學科普網站，用互動的方式介紹統計與資料分析的觀念，讓沒有統計背景的人也看得懂。<a target="_blank" rel="noopener" href="https://statlulume-is-me.github.io/stat_1111/">開啟網站</a></p></div>
+  </div>
+</section>
+
+<section id="works">
+  <h2>課程作業</h2>
+  <p class="lead">點任何一張，就會打開 GitHub 上的程式、圖表和說明。</p>
+
+  <h3>分類與預測</h3>
+  <div class="grid">
+    <a class="card" target="_blank" rel="noopener" href="https://github.com/BGwatermelon/BGwatermelon.github.io/tree/main/works/02-lda-svm-breast-cancer"><img src="works/02-lda-svm-breast-cancer/images/confusion.png" alt="四個模型的混淆矩陣"><div><small>R｜期中作業</small><h4><i>1</i>乳癌分類：LDA、QDA、SVM</h4><p>四個模型正確率都是 98.3%，但漏判惡性的人數不一樣。</p><strong>重複切分 200 次：LDA 平均漏判 5.8 人</strong></div></a>
+    <a class="card" target="_blank" rel="noopener" href="https://github.com/BGwatermelon/BGwatermelon.github.io/tree/main/works/03-ensemble-baseball"><img src="works/03-ensemble-baseball/plots/pred_vs_obs.png" alt="四種模型的預測與實際值"><div><small>R｜GitHub &amp; Ensemble Learning</small><h4><i>2</i>集成學習：預測球員薪資</h4><p>線性迴歸、迴歸樹、隨機森林、XGBoost 四種模型比較。</p><strong>誤差從 0.557 降到 0.357（少 36%）</strong></div></a>
+  </div>
+
+  <h3>資料探索、降維與影像</h3>
+  <div class="grid">
+    <a class="card" target="_blank" rel="noopener" href="https://github.com/BGwatermelon/BGwatermelon.github.io/tree/main/works/01-week2-eda-pca-tsne"><img src="works/01-week2-eda-pca-tsne/images/pca.png" alt="企鵝資料 PCA 圖"><div><small>Python｜第二週</small><h4><i>3</i>探索分析與降維：PCA、t-SNE</h4><p>4 個測量值壓成平面，Gentoo 一眼就分得出來。</p><strong>前兩個主成分保留 88% 的資訊</strong></div></a>
+    <a class="card" target="_blank" rel="noopener" href="https://github.com/BGwatermelon/BGwatermelon.github.io/tree/main/works/04-cnn"><img src="works/04-cnn/images/my_shoe.png" alt="模型把我的鞋子認成包包"><div><small>Python｜CNN</small><h4><i>4</i>CNN：圖片辨識</h4><p>考卷全對的模型，看到我自己拍的鞋子卻說是包包。</p><strong>鞋子 vs 包包 100%，T 恤 vs 襯衫 82%</strong></div></a>
+  </div>
+
+  <h3>時間序列</h3>
+  <div class="grid">
+    <a class="card" target="_blank" rel="noopener" href="https://github.com/BGwatermelon/BGwatermelon.github.io/tree/main/works/05-rnn-glucose"><img src="works/05-rnn-glucose/images/cgm_data.png" alt="模擬血糖資料"><div><small>Python｜W12</small><h4><i>5</i>RNN：預測 30 分鐘後的血糖</h4><p>SimpleRNN、LSTM、GRU，再加入「一天中的時刻」。</p><strong>【執行後補上最佳 RMSE】</strong></div></a>
+    <a class="card" target="_blank" rel="noopener" href="https://github.com/BGwatermelon/BGwatermelon.github.io/tree/main/works/06-time-series-co2"><img src="works/06-time-series-co2/images/forecast.png" alt="CO2 預測圖"><div><small>Python｜W15</small><h4><i>6</i>時間序列：SARIMA vs LSTM</h4><p>預測 60 個月的 CO₂ 濃度，傳統模型反而贏。</p><strong>SARIMA 0.945，LSTM 1.731（RMSE）</strong></div></a>
+  </div>
+
+  <p class="git"><b>Git 與 GitHub：</b>學會 commit、push，把本機的紀錄同步到 GitHub，也用 GitHub Pages 架了這個網站。<a target="_blank" rel="noopener" href="https://github.com/BGwatermelon/git-tutorial">看課堂練習</a></p>
+</section>
+
+<section id="project">
+  <h2>自主分析</h2>
+  <div class="todo"><b>【自主分析待補】</b>選好題目和資料後，這一段會放：問題、資料來源、方法、結果圖與結論。</div>
+</section>
+
+<section id="learn">
+  <h2>我學到的三件事</h2>
+  <ul class="learn">
+    <li><b>正確率一樣，不代表模型一樣好。</b>乳癌分類時，漏判一個病人的代價比誤報大很多。</li>
+    <li><b>模型不是越複雜越好。</b>CO₂ 資料上 SARIMA 贏過 LSTM，要看資料的型態和數量。</li>
+    <li><b>模型只在「跟訓練資料長得像」的地方可靠。</b>我的鞋子照片讓 CNN 很有自信地答錯。</li>
+  </ul>
+</section>
+
+<footer>施冠宏・輔仁大學 統計資訊學系　|　<a href="https://github.com/BGwatermelon">github.com/BGwatermelon</a></footer>
+</div>
+<script>
+(function(){
+  var a=[].slice.call(document.querySelectorAll('nav a'));
+  function f(){
+    var end=innerHeight+scrollY>=document.documentElement.scrollHeight-4,c=null;
+    a.forEach(function(x){if(document.querySelector(x.getAttribute('href')).getBoundingClientRect().top<innerHeight*.4)c=x});
+    if(end)c=a[a.length-1];
+    a.forEach(function(x){x.classList.toggle('now',x===c)});
+  }
+  addEventListener('scroll',f,{passive:true});f();
+})();
+</script>
+</body>
+</html>
